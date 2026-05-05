@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecodroid | Limpiando el futuro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .text-ecodroid-yellow { color: #facc15; }
+        .bg-ecodroid-blue { background-color: #1e3a8a; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-900"><i class="fas fa-robot text-yellow-500 mr-2"></i>Nouti-ECO</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#inicio" class="text-gray-700 hover:text-blue-900">Inicio</a>
+                    <a href="#tecnologia" class="text-gray-700 hover:text-blue-900">Tecnología</a>
+                    <a href="impacto.html" class="text-gray-700 hover:text-blue-900">Impacto</a>
+                    <a href="contactanos.html" class="bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-blue-800">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-gradient h-[80vh] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">ECO-DROID</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto text-gray-200">
+                El primer barco recolector de basura controlado a distancia diseñado para limpiar lagos y ríos con precisión robótica.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#tecnologia" class="bg-yellow-500 text-blue-900 px-8 py-3 rounded-full font-bold text-lg hover:bg-yellow-400 transition">Ver Tecnología</a>
+                <a href="impacto.html" class="border-2 border-white px-8 py-3 rounded-full font-bold text-lg hover:bg-white hover:text-blue-900 transition">Nuestro Impacto</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="tecnologia" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-blue-900">Especificaciones Técnicas</h2>
+            <div class="h-1 w-20 bg-yellow-500 mx-auto mt-2"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-md border-b-4 border-yellow-500 text-center">
+                <div class="text-4xl mb-4 text-blue-900"><i class="fas fa-dumpster"></i></div>
+                <h3 class="text-xl font-bold mb-2">Capacidad de Carga</h3>
+                <p class="text-3xl font-black text-blue-900">1.5 KG</p>
+                <p class="text-gray-500 mt-2">De residuos sólidos por cada ciclo de limpieza.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-md border-b-4 border-yellow-500 text-center">
+                <div class="text-4xl mb-4 text-blue-900"><i class="fas fa-broadcast-tower"></i></div>
+                <h3 class="text-xl font-bold mb-2">Control Remoto</h3>
+                <p class="text-3xl font-black text-blue-900">2.4 GHz</p>
+                <p class="text-gray-500 mt-2">Tecnología inalámbrica con alcance de 150 metros.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-md border-b-4 border-yellow-500 text-center">
+                <div class="text-4xl mb-4 text-blue-900"><i class="fas fa-battery-three-quarters"></i></div>
+                <h3 class="text-xl font-bold mb-2">Autonomía</h3>
+                <p class="text-3xl font-black text-blue-900">1-2 HORAS</p>
+                <p class="text-gray-500 mt-2">Batería 18650 de litio con buena autinomia .</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="bg-blue-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-4xl font-bold mb-4 italic text-yellow-500">Nouti-ECO</h2>
+                <p class="text-gray-300 text-lg mb-6">Estamos en fase de desarrollo y buscando colaboradores. Si te apasiona la tecnología ambiental, ¡contáctanos!</p>
+                <div class="flex space-x-6 text-2xl">
+                    <a href="https://www.instagram.com/nautieco?igsh=dTRxcGNxdjRhcGQx
+" class="hover:text-yellow-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/@nouti.eco.robot.limpiador?si=D0k9M2qM9n3LdgBk
+" class="hover:text-yellow-500 transition"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.facebook.com/share/1Jh89iEbik/?mibextid=wwXlfr" class="hover:text-yellow-500 transition"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-white/10 text-gray-400 text-sm">
+            &copy; 2026 Ecodroid Project - Tecnología para un Planeta Sano - Cuenca, Ecuador
+        </div>
+    </footer>
+
+</body>
+</html>
